@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+<uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.BLUETOOTH" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+
+
+    <application
+        android:allowBackup="true"
+        android:label="WatchBridge"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.WatchBridge">
+
+        <provider
+            android:name=".settings.SettingsProvider"
+            android:authorities="com.yourapp.watchbridge.settings"
+            android:exported="true" />
+
+        <service
+            android:name=".bridge.BridgeService"
+            android:exported="true"
+            android:foregroundServiceType="dataSync" />
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Optional: an action you can trigger from other apps (or a patched app) -->
+        <activity
+            android:name=".ui.AssistantTriggerActivity"
+            android:exported="true"
+            android:theme="@style/Theme.WatchBridge.Transparent">
+            <intent-filter>
+                <action android:name="com.yourapp.watchbridge.ACTION_TALK" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+    </application>
+</manifest>
