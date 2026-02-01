@@ -6,14 +6,14 @@ A minimal Android app to store:
 
 And:
 - Push a test sensor into Home Assistant via REST
-- Run a foreground "bridge" service intended to receive audio chunks (e.g., from a connector app) and forward them to your server.
+- Run a foreground "bridge" service intended to receive audio chunks (e.g., from a connector app) and forward them to a webrtc server.
 
-## Home Assistant REST
+## Home Assistant REST (optional)
 It uses: POST {HA_BASE}/api/states/<entity_id> with Authorization: Bearer <token>
 
 ## Settings Provider
 Exposes a read-only ContentProvider:
-content://com.yourapp.watchbridge.settings/settings
+content://com.xiaomiwatchapp.watchbridge.settings/settings
 
 Columns:
 - server_base_url
@@ -23,11 +23,10 @@ Columns:
 
 
 ## Assistant API
-Default base URL is https://ai-api.cetimmer-web.nl (override in settings).
 Uses:
 - POST /chat (message, use_web)
 - POST /tts (text, language)
-Authorization: Bearer <token> if provided.
+Authorization: Bearer <token> if provided. (is necessary in order to work)
 
 ## WebRTC (server as peer)
 Start RTC in the app to keep the phone in "call audio" mode.
