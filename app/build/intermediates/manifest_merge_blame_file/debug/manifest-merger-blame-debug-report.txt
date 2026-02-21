@@ -1,0 +1,191 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.cetimmer.watchbridge"
+4    android:versionCode="1"
+5    android:versionName="0.1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:3:5-67
+11-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:3:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:4:5-79
+12-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:4:22-76
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+13-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:5:5-77
+13-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:5:22-74
+14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+14-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:6:5-87
+14-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:6:22-84
+15    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+15-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:7:5-77
+15-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:7:22-74
+16    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+16-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:8:1-67
+16-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:8:18-64
+17    <uses-permission android:name="android.permission.BLUETOOTH" />
+17-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:9:5-68
+17-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:9:22-65
+18    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+18-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:10:5-74
+18-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:10:22-71
+19    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+19-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:11:5-76
+19-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:11:22-73
+20
+21    <permission
+21-->[androidx.core:core:1.13.1] C:\Users\chris\.gradle\caches\transforms-3\d16141837b1dfced26fb2d5628bc2c81\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+22        android:name="com.cetimmer.watchbridge.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+22-->[androidx.core:core:1.13.1] C:\Users\chris\.gradle\caches\transforms-3\d16141837b1dfced26fb2d5628bc2c81\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+23        android:protectionLevel="signature" />
+23-->[androidx.core:core:1.13.1] C:\Users\chris\.gradle\caches\transforms-3\d16141837b1dfced26fb2d5628bc2c81\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+24
+25    <uses-permission android:name="com.cetimmer.watchbridge.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+25-->[androidx.core:core:1.13.1] C:\Users\chris\.gradle\caches\transforms-3\d16141837b1dfced26fb2d5628bc2c81\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+25-->[androidx.core:core:1.13.1] C:\Users\chris\.gradle\caches\transforms-3\d16141837b1dfced26fb2d5628bc2c81\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+26
+27    <application
+27-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:14:5-51:19
+28        android:allowBackup="true"
+28-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:16:9-35
+29        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+29-->[androidx.core:core:1.13.1] C:\Users\chris\.gradle\caches\transforms-3\d16141837b1dfced26fb2d5628bc2c81\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+30        android:debuggable="true"
+31        android:extractNativeLibs="false"
+32        android:label="WatchBridge"
+32-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:17:9-36
+33        android:supportsRtl="true"
+33-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:18:9-35
+34        android:testOnly="true"
+35        android:theme="@style/Theme.WatchBridge"
+35-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:19:9-49
+36        android:usesCleartextTraffic="true" >
+36-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:15:9-44
+37        <provider
+37-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:21:9-24:39
+38            android:name="com.cetimmer.watchbridge.settings.SettingsProvider"
+38-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:22:13-54
+39            android:authorities="com.cetimmer.watchbridge.settings"
+39-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:23:13-68
+40            android:exported="true" />
+40-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:24:13-36
+41
+42        <service
+42-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:26:9-29:56
+43            android:name="com.cetimmer.watchbridge.bridge.BridgeService"
+43-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:27:13-49
+44            android:exported="true"
+44-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:28:13-36
+45            android:foregroundServiceType="dataSync" />
+45-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:29:13-53
+46
+47        <activity
+47-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:31:9-38:20
+48            android:name="com.cetimmer.watchbridge.ui.MainActivity"
+48-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:32:13-44
+49            android:exported="true" >
+49-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:33:13-36
+50            <intent-filter>
+50-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:34:13-37:29
+51                <action android:name="android.intent.action.MAIN" />
+51-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:35:17-69
+51-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:35:25-66
+52
+53                <category android:name="android.intent.category.LAUNCHER" />
+53-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:36:17-77
+53-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:36:27-74
+54            </intent-filter>
+55        </activity>
+56
+57        <!-- Optional: an action you can trigger from other apps (or a patched app) -->
+58        <activity
+58-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:41:9-49:20
+59            android:name="com.cetimmer.watchbridge.ui.AssistantTriggerActivity"
+59-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:42:13-56
+60            android:exported="true"
+60-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:43:13-36
+61            android:theme="@style/Theme.WatchBridge.Transparent" >
+61-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:44:13-65
+62            <intent-filter>
+62-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:45:13-48:29
+63                <action android:name="com.cetimmer.watchbridge.ACTION_TALK" />
+63-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:46:17-79
+63-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:46:25-76
+64
+65                <category android:name="android.intent.category.DEFAULT" />
+65-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:47:17-76
+65-->C:\Users\chris\Documents\watchapp\app\src\main\AndroidManifest.xml:47:27-73
+66            </intent-filter>
+67        </activity>
+68
+69        <provider
+69-->[androidx.emoji2:emoji2:1.3.0] C:\Users\chris\.gradle\caches\transforms-3\717f9dc071b78a0adec328cdd5ebdb1e\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+70            android:name="androidx.startup.InitializationProvider"
+70-->[androidx.emoji2:emoji2:1.3.0] C:\Users\chris\.gradle\caches\transforms-3\717f9dc071b78a0adec328cdd5ebdb1e\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+71            android:authorities="com.cetimmer.watchbridge.androidx-startup"
+71-->[androidx.emoji2:emoji2:1.3.0] C:\Users\chris\.gradle\caches\transforms-3\717f9dc071b78a0adec328cdd5ebdb1e\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+72            android:exported="false" >
+72-->[androidx.emoji2:emoji2:1.3.0] C:\Users\chris\.gradle\caches\transforms-3\717f9dc071b78a0adec328cdd5ebdb1e\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+73            <meta-data
+73-->[androidx.emoji2:emoji2:1.3.0] C:\Users\chris\.gradle\caches\transforms-3\717f9dc071b78a0adec328cdd5ebdb1e\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+74                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+74-->[androidx.emoji2:emoji2:1.3.0] C:\Users\chris\.gradle\caches\transforms-3\717f9dc071b78a0adec328cdd5ebdb1e\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+75                android:value="androidx.startup" />
+75-->[androidx.emoji2:emoji2:1.3.0] C:\Users\chris\.gradle\caches\transforms-3\717f9dc071b78a0adec328cdd5ebdb1e\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+76            <meta-data
+76-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\chris\.gradle\caches\transforms-3\f65ecc3788deedbb02a8d14b7a9fa4dd\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+77                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+77-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\chris\.gradle\caches\transforms-3\f65ecc3788deedbb02a8d14b7a9fa4dd\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+78                android:value="androidx.startup" />
+78-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\chris\.gradle\caches\transforms-3\f65ecc3788deedbb02a8d14b7a9fa4dd\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+79            <meta-data
+79-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\chris\.gradle\caches\transforms-3\53e5439126cfd03d1d0ad7a58a0140ed\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+80                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+80-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\chris\.gradle\caches\transforms-3\53e5439126cfd03d1d0ad7a58a0140ed\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+81                android:value="androidx.startup" />
+81-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\chris\.gradle\caches\transforms-3\53e5439126cfd03d1d0ad7a58a0140ed\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+82        </provider>
+83
+84        <receiver
+84-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\chris\.gradle\caches\transforms-3\53e5439126cfd03d1d0ad7a58a0140ed\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+85            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\chris\.gradle\caches\transforms-3\53e5439126cfd03d1d0ad7a58a0140ed\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+86            android:directBootAware="false"
+86-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\chris\.gradle\caches\transforms-3\53e5439126cfd03d1d0ad7a58a0140ed\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+87            android:enabled="true"
+87-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\chris\.gradle\caches\transforms-3\53e5439126cfd03d1d0ad7a58a0140ed\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+88            android:exported="true"
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\chris\.gradle\caches\transforms-3\53e5439126cfd03d1d0ad7a58a0140ed\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+89            android:permission="android.permission.DUMP" >
+89-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\chris\.gradle\caches\transforms-3\53e5439126cfd03d1d0ad7a58a0140ed\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+90            <intent-filter>
+90-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\chris\.gradle\caches\transforms-3\53e5439126cfd03d1d0ad7a58a0140ed\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+91                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\chris\.gradle\caches\transforms-3\53e5439126cfd03d1d0ad7a58a0140ed\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\chris\.gradle\caches\transforms-3\53e5439126cfd03d1d0ad7a58a0140ed\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+92            </intent-filter>
+93            <intent-filter>
+93-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\chris\.gradle\caches\transforms-3\53e5439126cfd03d1d0ad7a58a0140ed\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+94                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\chris\.gradle\caches\transforms-3\53e5439126cfd03d1d0ad7a58a0140ed\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\chris\.gradle\caches\transforms-3\53e5439126cfd03d1d0ad7a58a0140ed\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+95            </intent-filter>
+96            <intent-filter>
+96-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\chris\.gradle\caches\transforms-3\53e5439126cfd03d1d0ad7a58a0140ed\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+97                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\chris\.gradle\caches\transforms-3\53e5439126cfd03d1d0ad7a58a0140ed\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\chris\.gradle\caches\transforms-3\53e5439126cfd03d1d0ad7a58a0140ed\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+98            </intent-filter>
+99            <intent-filter>
+99-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\chris\.gradle\caches\transforms-3\53e5439126cfd03d1d0ad7a58a0140ed\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+100                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\chris\.gradle\caches\transforms-3\53e5439126cfd03d1d0ad7a58a0140ed\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\chris\.gradle\caches\transforms-3\53e5439126cfd03d1d0ad7a58a0140ed\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+101            </intent-filter>
+102        </receiver>
+103    </application>
+104
+105</manifest>

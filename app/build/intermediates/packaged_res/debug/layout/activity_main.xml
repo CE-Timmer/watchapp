@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="8dp"
+            android:text="Server settings"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etServerBaseUrl"
+            android:layout_width="match_parent"
+            android:layout_height="73dp"
+            android:hint="AI Server Base URL (e.g. https://your-ai-server.com)"
+            android:inputType="textUri" />
+
+        <EditText
+            android:id="@+id/etServerApiKey"
+            android:layout_width="match_parent"
+            android:layout_height="63dp"
+            android:hint="AI Server API Key (optional)"
+            android:inputType="textPassword" />
+
+        <Space android:layout_width="match_parent" android:layout_height="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Home Assistant settings (REST)"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etHaBaseUrl"
+            android:layout_width="match_parent"
+            android:layout_height="69dp"
+            android:hint="HA Base URL (e.g. http://homeassistant.local:8123)"
+            android:inputType="textUri" />
+
+        <EditText
+            android:id="@+id/etHaToken"
+            android:layout_width="match_parent"
+            android:layout_height="63dp"
+            android:hint="HA Long-Lived Access Token"
+            android:inputType="textPassword" />
+
+        <Space android:layout_width="match_parent" android:layout_height="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnSave"
+                android:layout_width="0dp"
+                android:layout_height="99dp"
+                android:layout_weight="1"
+                android:text="@string/save" />
+
+            <Space android:layout_width="12dp" android:layout_height="1dp"/>
+
+            <Button
+                android:id="@+id/btnTestAi"
+                android:layout_width="0dp"
+                android:layout_height="99dp"
+                android:layout_weight="1"
+                android:text="@string/test_ai" />
+        </LinearLayout>
+
+        <Space android:layout_width="match_parent" android:layout_height="8dp"/>
+
+        <Button
+            android:id="@+id/btnTestHa"
+            android:layout_width="match_parent"
+            android:layout_height="85dp"
+            android:text="@string/test_ha" />
+
+        <Space android:layout_width="match_parent" android:layout_height="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Assistant"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etRtcOfferUrl"
+            android:layout_width="match_parent"
+            android:layout_height="61dp"
+            android:hint="RTC Offer URL (private / leave empty)"
+            android:importantForAutofill="no"
+            android:inputType="textUri" />
+
+
+        <CheckBox
+            android:id="@+id/cbSco"
+            android:layout_width="match_parent"
+            android:layout_height="76dp"
+            android:text="Try play audio via call Bluetooth (SCO) (experimental)" />
+
+        <Button
+            android:id="@+id/btnTalk"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:text="Talk (STT → AI → TTS)" />
+
+
+<Space android:layout_width="match_parent" android:layout_height="16dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnStart"
+                android:layout_width="0dp"
+                android:layout_height="92dp"
+                android:layout_weight="1"
+                android:text="@string/start_service" />
+
+            <Space android:layout_width="12dp" android:layout_height="1dp"/>
+
+            <Button
+                android:id="@+id/btnStop"
+                android:layout_width="0dp"
+                android:layout_height="92dp"
+                android:layout_weight="1"
+                android:text="@string/stop_service" />
+        </LinearLayout>
+
+
+        <Space android:layout_width="match_parent" android:layout_height="12dp"/>
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="53dp"
+            android:text="Status: idle"
+            android:textSize="14sp" />
+    </LinearLayout>
+</ScrollView>
