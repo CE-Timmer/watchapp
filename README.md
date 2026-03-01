@@ -1,3 +1,9 @@
+# WARNING! This app is still in Development and is far from finished. It may or may not work yet.
+## At this moment i am using the notify for xiaomi app to connect to the watch, i am planning on releasing my own app in the future.
+## You need to host your own local ollama model and an api for it to be able to use this app service.
+
+
+
 # WatchBridge (Android)
 
 A minimal Android app to store:
@@ -22,7 +28,7 @@ Columns:
 - ha_token
 
 
-## Assistant API
+## AI Assistant API
 Uses:
 - POST /chat (message, use_web)
 - POST /tts (text, language)
